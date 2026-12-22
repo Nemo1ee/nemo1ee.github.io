@@ -29,9 +29,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 <template>
   <header class="site-header">
     <div class="header-inner">
-      <RouterLink class="brand" to="/blog" aria-label="Nem0Lee 博客首页">
+      <RouterLink class="brand" to="/blog" aria-label="Nemo1ee 博客首页">
         <img class="brand-lemon" src="/images/lemon.png" alt="" />
-        <span class="brand-copy">nem0lee</span>
+        <span class="brand-copy">nemo1ee</span>
       </RouterLink>
 
       <nav class="desktop-nav" aria-label="主导航">

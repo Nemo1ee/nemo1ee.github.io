@@ -5,7 +5,7 @@ import { projects } from '@/lib/content'
 
 useHead({
   title: '项目',
-  meta: [{ name: 'description', content: 'Nem0Lee 的项目与实践记录。' }],
+  meta: [{ name: 'description', content: 'Nemo1ee 的项目与实践记录。' }],
 })
 </script>
 

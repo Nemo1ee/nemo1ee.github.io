@@ -11,7 +11,7 @@ const recentNotes = computed(() => notes.slice(0, 3))
 
 useHead({
   title: '博客首页',
-  meta: [{ name: 'description', content: 'Nem0Lee 的小记、学习笔记与个人简历。' }],
+  meta: [{ name: 'description', content: 'Nemo1ee 的小记、学习笔记与个人简历。' }],
 })
 </script>
 

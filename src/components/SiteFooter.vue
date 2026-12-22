@@ -2,7 +2,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div>
-        <RouterLink class="footer-brand" to="/blog">nem0lee</RouterLink>
+        <RouterLink class="footer-brand" to="/blog">nemo1ee</RouterLink>
         <p class="footer-tagline">待填写 · 一句你自己的站标</p>
       </div>
       <div class="footer-links">
@@ -15,13 +15,13 @@
         </div>
         <div>
           <span>连接</span>
-          <a href="https://github.com/Nem0Lee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/Nemo1ee" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="/rss.xml" target="_blank" rel="noopener noreferrer">RSS</a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© {{ new Date().getFullYear() }} Nem0Lee</span>
+      <span>© {{ new Date().getFullYear() }} Nemo1ee</span>
       <span>Built with Vue · Deployed on GitHub Pages</span>
     </div>
   </footer>

@@ -14,11 +14,11 @@ const resumeSizeKb = Math.max(1, Math.round((resumeMeta.size ?? 0) / 1024))
       <header class="about-simple-header">
         <div class="lemon-portrait" aria-hidden="true"><span>N</span></div>
         <div>
-          <p class="eyebrow"><span>ABOUT</span> NEMO · NEM0LEE</p>
+          <p class="eyebrow"><span>ABOUT</span> NEMO · NEMO1EE</p>
           <h1>你好，我是 Nemo。</h1>
           <p><PlaceholderText text="一两句话介绍你自己，例如方向、在学什么" /></p>
           <div class="about-actions">
-            <a href="https://github.com/Nem0Lee" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+            <a href="https://github.com/Nemo1ee" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
           </div>
         </div>
       </header>

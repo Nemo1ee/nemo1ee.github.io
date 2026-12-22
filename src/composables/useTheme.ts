@@ -16,7 +16,7 @@ export function useTheme() {
   function initTheme() {
     if (initialized || typeof window === 'undefined') return
     initialized = true
-    const saved = localStorage.getItem('nem0lee-theme')
+    const saved = localStorage.getItem('nemo1ee-theme')
     const current = document.documentElement.dataset.theme
     applyTheme(saved === 'dark' || saved === 'light' ? saved : current === 'dark' ? 'dark' : 'light')
   }
@@ -24,7 +24,7 @@ export function useTheme() {
   function toggleTheme() {
     const next = theme.value === 'dark' ? 'light' : 'dark'
     applyTheme(next)
-    localStorage.setItem('nem0lee-theme', next)
+    localStorage.setItem('nemo1ee-theme', next)
   }
 
   return { theme, isDark: computed(() => theme.value === 'dark'), initTheme, toggleTheme }

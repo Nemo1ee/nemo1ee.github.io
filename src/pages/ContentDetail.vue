@@ -79,7 +79,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', updateProgress))
           <p class="article-deck">{{ entry.description }}</p>
           <div class="article-byline">
             <div class="author-monogram">N0</div>
-            <div><strong>Nem0Lee</strong><span>作者</span></div>
+            <div><strong>Nemo1ee</strong><span>作者</span></div>
             <div class="byline-separator"></div>
             <div><time :datetime="entry.date">{{ formatDate(entry.date) }}</time><span>{{ readingLabel(entry) }}</span></div>
             <button type="button" class="share-button" @click="copyLink">{{ copied ? '链接已复制' : '分享本文 ↗' }}</button>

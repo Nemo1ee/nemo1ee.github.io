@@ -1,5 +1,5 @@
 {
-  "name": "nem0lee-blog",
+  "name": "nemo1ee-blog",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -14,7 +14,7 @@
     "@unhead/vue": "^2.0.0",
     "highlight.js": "^11.11.1",
     "markdown-it": "^14.1.0",
-    "nem0lee-blog": "file:",
+    "nemo1ee-blog": "file:",
     "vue": "^3.5.24",
     "vue-router": "^4.6.4",
     "yaml": "^2.8.2"

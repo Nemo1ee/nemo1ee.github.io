@@ -12,9 +12,9 @@ const isCover = computed(() => route.meta.cover === true)
 
 useHead({
   htmlAttrs: { lang: 'zh-CN' },
-  titleTemplate: (title) => title ? `${title} · Nem0Lee` : 'Nem0Lee · 记录探索，保持好奇',
+  titleTemplate: (title) => title ? `${title} · Nemo1ee` : 'Nemo1ee · 记录探索，保持好奇',
   meta: [
-    { property: 'og:site_name', content: 'Nem0Lee' },
+    { property: 'og:site_name', content: 'Nemo1ee' },
     { property: 'og:type', content: 'website' },
   ],
 })

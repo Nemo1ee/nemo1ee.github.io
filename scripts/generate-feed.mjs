@@ -5,7 +5,7 @@ import YAML from 'yaml'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const dist = join(root, 'dist')
-const site = 'https://nem0lee.github.io'
+const site = 'https://nemo1ee.github.io'
 
 function collect(directory) {
   return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
@@ -38,7 +38,7 @@ const xml = (value) => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;'
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Nem0Lee</title>
+    <title>Nemo1ee</title>
     <link>${site}/</link>
     <description>记录网络安全、技术研究与持续学习。</description>
     <language>zh-CN</language>
